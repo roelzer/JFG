@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:38:51.904Z",
+ "updated": "2026-11-29T17:12:34.547Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -43,7 +43,7 @@
    "id": "02JR5RU0A0000000VS5489B1VVFL9LLH",
    "name": "JFG Rothsee Süd",
    "typeName": "C-Junioren",
-   "competition": "C1-Jun. 1. Rd. Gr 2",
+   "competition": "C1-Jun. 1. Rd. Gr 3",
    "label": "U15",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -1213,7 +1213,7 @@
    "guestClubId": "00ES8GNKM800000SVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "(SG) 1. FC-VfL Pleinfeld",
-   "result": "",
+   "result": "2:1",
    "competition": "C1-Jun. 1. Rd. Gr 3",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1229,7 +1229,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "TSG 08 Roth",
-   "result": "",
+   "result": "0:5",
    "competition": "C1-Jun. 1. Rd. Gr 3",
    "competitionType": "Hallenturniere (Futsal)"
   },
