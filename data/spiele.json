@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:28:45.385Z",
+ "updated": "2026-12-01T15:59:33.765Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -29,6 +29,14 @@
    "typeName": "B-Junioren",
    "competition": "U 17 (B-Jun.) BOL Mittelfranken",
    "label": "U17",
+   "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
+  },
+  {
+   "id": "0325KAJI28000000VS5489BRVUOK2ECN",
+   "name": "JFG Rothsee Süd",
+   "typeName": "A-Junioren",
+   "competition": "A-Jun. 1. Rd. Gr. 1",
+   "label": "U19",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
   {
@@ -1314,6 +1322,22 @@
    "competitionType": "Freundschaftsspiele"
   },
   {
+   "id": "032NHHIHD0000000VS5489BTVSIO88SN",
+   "teamId": "0325KAJI28000000VS5489BRVUOK2ECN",
+   "label": "U19",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "home": "JFG Rothsee Süd",
+   "guest": "JFG Schloßberger Land",
+   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "guestClubId": "030RE5HISC000000VS5489C2VTHLIB02",
+   "isHome": true,
+   "opponent": "JFG Schloßberger Land",
+   "result": "",
+   "competition": "A-Jun. 1. Rd. Gr. 5",
+   "competitionType": "Hallenturniere (Futsal)"
+  },
+  {
    "id": "032LVL00TS000000VS5489BUVT7T9F23",
    "teamId": "02JR5S1M5C000000VS5489B1VVFL9LLH",
    "label": "U13",
@@ -1327,6 +1351,22 @@
    "opponent": "(SG) TSV Mörsdorf",
    "result": "",
    "competition": "D1-Jun. 1. Rd. Gr 11",
+   "competitionType": "Hallenturniere (Futsal)"
+  },
+  {
+   "id": "032NHHIHEC000000VS5489BTVSIO88SN",
+   "teamId": "0325KAJI28000000VS5489BRVUOK2ECN",
+   "label": "U19",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "home": "TSG 08 Roth",
+   "guest": "JFG Rothsee Süd",
+   "homeClubId": "00ES8GNKM8000017VV0AG08LVUPGND5I",
+   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "isHome": false,
+   "opponent": "TSG 08 Roth",
+   "result": "",
+   "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
   {
@@ -1346,6 +1386,22 @@
    "competitionType": "Hallenturniere (Futsal)"
   },
   {
+   "id": "032NHHIHGG000000VS5489BTVSIO88SN",
+   "teamId": "0325KAJI28000000VS5489BRVUOK2ECN",
+   "label": "U19",
+   "date": "2026-12-20",
+   "time": "16:15",
+   "home": "JFG Rothsee Süd",
+   "guest": "SV Leerstetten",
+   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "guestClubId": "00ES8GNKM800000AVV0AG08LVUPGND5I",
+   "isHome": true,
+   "opponent": "SV Leerstetten",
+   "result": "",
+   "competition": "A-Jun. 1. Rd. Gr. 5",
+   "competitionType": "Hallenturniere (Futsal)"
+  },
+  {
    "id": "032LVL00VK000000VS5489BUVT7T9F23",
    "teamId": "02JR5S1M5C000000VS5489B1VVFL9LLH",
    "label": "U13",
@@ -1359,6 +1415,22 @@
    "opponent": "(SG) TSV Freystadt",
    "result": "",
    "competition": "D1-Jun. 1. Rd. Gr 11",
+   "competitionType": "Hallenturniere (Futsal)"
+  },
+  {
+   "id": "032NHHIHI4000000VS5489BTVSIO88SN",
+   "teamId": "0325KAJI28000000VS5489BRVUOK2ECN",
+   "label": "U19",
+   "date": "2026-12-20",
+   "time": "16:45",
+   "home": "JFG Wendelsteiner Fußball",
+   "guest": "JFG Rothsee Süd",
+   "homeClubId": "00ES8GNKL0000007VV0AG08LVUPGND5I",
+   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "isHome": false,
+   "opponent": "JFG Wendelsteiner Fußball",
+   "result": "",
+   "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
   {
@@ -2070,6 +2142,8 @@
   "00ES8GNKR8000012VV0AG08LVUPGND5I": "logos/00ES8GNKR8000012VV0AG08LVUPGND5I.png",
   "00ES8GNKDG000019VV0AG08LVUPGND5I": "logos/00ES8GNKDG000019VV0AG08LVUPGND5I.png",
   "00ES8GNKR800001CVV0AG08LVUPGND5I": "logos/00ES8GNKR800001CVV0AG08LVUPGND5I.png",
+  "030RE5HISC000000VS5489C2VTHLIB02": "logos/030RE5HISC000000VS5489C2VTHLIB02.png",
+  "00ES8GNKM800000AVV0AG08LVUPGND5I": "logos/00ES8GNKM800000AVV0AG08LVUPGND5I.png",
   "00ES8GNKJO00000NVV0AG08LVUPGND5I": "logos/00ES8GNKJO00000NVV0AG08LVUPGND5I.png",
   "00ES8GNKL0000000VV0AG08LVUPGND5I": "logos/00ES8GNKL0000000VV0AG08LVUPGND5I.png",
   "00ES8GNKIG00001DVV0AG08LVUPGND5I": "logos/00ES8GNKIG00001DVV0AG08LVUPGND5I.png",
@@ -2082,7 +2156,6 @@
   "00ES8GNHN4000008VV0AG08LVUPGND5I": "logos/00ES8GNHN4000008VV0AG08LVUPGND5I.png",
   "00ES8GNKM800000SVV0AG08LVUPGND5I": "logos/00ES8GNKM800000SVV0AG08LVUPGND5I.png",
   "019P1AUGJK000000VV0AG80NVV9SUQL6": "logos/019P1AUGJK000000VV0AG80NVV9SUQL6.png",
-  "030RE5HISC000000VS5489C2VTHLIB02": "logos/030RE5HISC000000VS5489C2VTHLIB02.png",
   "00ES8GNKG000000NVV0AG08LVUPGND5I": "logos/00ES8GNKG000000NVV0AG08LVUPGND5I.png",
   "017JGJACJO000000VV0AG811VU45M4RK": "logos/017JGJACJO000000VV0AG811VU45M4RK.png",
   "00ES8GNKNG00000AVV0AG08LVUPGND5I": "logos/00ES8GNKNG00000AVV0AG08LVUPGND5I.png",
