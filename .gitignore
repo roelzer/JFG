@@ -1,2 +1,5 @@
 node_modules/
 .DS_Store
+.dev-team/
+.claude/worktrees/
+.claude/settings.local.json
