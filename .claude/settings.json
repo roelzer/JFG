@@ -99,7 +99,9 @@
       "PowerShell(node *website*/scripts/*)",
       "PowerShell(mkdir -p .dev-team*)",
       "PowerShell(mkdir -p docs*)",
-      "WebSearch"
+      "WebSearch",
+      "Bash(bash */fach/video/scripts/blender.sh*)",
+      "PowerShell(bash */fach/video/scripts/blender.sh*)"
     ],
     "deny": [
       "Bash(git push --force*)",
