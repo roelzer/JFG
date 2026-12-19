@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:37:24.599Z",
+ "updated": "2026-12-19T05:03:36.191Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -35,7 +35,7 @@
    "id": "0325KAJI28000000VS5489BRVUOK2ECN",
    "name": "JFG Rothsee Süd",
    "typeName": "A-Junioren",
-   "competition": "A-Jun. 1. Rd. Gr. 2",
+   "competition": "A-Jun. 1. Rd. Gr. 3",
    "label": "U19",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -43,7 +43,7 @@
    "id": "02JR5RSHOC000000VS5489B1VVFL9LLH",
    "name": "JFG Rothsee Süd",
    "typeName": "B-Junioren",
-   "competition": "B-Jun. 1. Rd. Gr. 2",
+   "competition": "B-Jun. 1. Rd. Gr. 4",
    "label": "U17",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -59,7 +59,7 @@
    "id": "02JR5RU0A0000000VS5489B1VVFL9LLH",
    "name": "JFG Rothsee Süd",
    "typeName": "C-Junioren",
-   "competition": "C1-Jun. 1. Rd. Gr 7",
+   "competition": "C1-Jun. 1. Rd. Gr 9",
    "label": "U15",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
