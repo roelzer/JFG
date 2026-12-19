@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:03:36.191Z",
+ "updated": "2026-12-19T11:57:19.101Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -1389,7 +1389,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "1. FC Schwand 2",
-   "result": "",
+   "result": "1:5",
    "competition": "D2-Jun. 1. Rd. Gr 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1405,7 +1405,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "DJK Eintracht Allersberg 2",
-   "result": "",
+   "result": "1:2",
    "competition": "D2-Jun. 1. Rd. Gr 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1421,7 +1421,7 @@
    "guestClubId": "00ES8GNKJO00000LVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "SV Mühlhausen 2",
-   "result": "",
+   "result": "5:0",
    "competition": "D2-Jun. 1. Rd. Gr 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1437,7 +1437,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "JFG Hopfenland 2",
-   "result": "",
+   "result": "0:3",
    "competition": "D2-Jun. 1. Rd. Gr 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1453,7 +1453,7 @@
    "guestClubId": "00ES8GNKL000000QVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "TV 21 Büchenbach II",
-   "result": "",
+   "result": "0:0",
    "competition": "D2-Jun. 1. Rd. Gr 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
