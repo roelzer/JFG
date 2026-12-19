@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:57:19.101Z",
+ "updated": "2026-12-19T14:43:35.705Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -13,14 +13,6 @@
    "typeName": "D-Junioren",
    "competition": "U 13 (D-Jun.) BOL Mittelfranken",
    "label": "U13",
-   "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
-  },
-  {
-   "id": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "name": "JFG Rothsee Süd",
-   "typeName": "A-Junioren",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "label": "U19",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
   {
@@ -59,7 +51,7 @@
    "id": "02JR5RU0A0000000VS5489B1VVFL9LLH",
    "name": "JFG Rothsee Süd",
    "typeName": "C-Junioren",
-   "competition": "C1-Jun. 1. Rd. Gr 9",
+   "competition": "C1-Jun. 1. Rd. Gr 8",
    "label": "U15",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -146,22 +138,6 @@
    "competitionType": "Freundschaftsspiele"
   },
   {
-   "id": "031NCQ385S000000VS5489BTVV1LNS7C",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-08-16",
-   "time": "12:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "TSV Neudrossenfeld",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNK4O000007VV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "TSV Neudrossenfeld",
-   "result": "",
-   "competition": "Freundschaftsspiel",
-   "competitionType": "Freundschaftsspiele"
-  },
-  {
    "id": "031O9IIRGO000000VS5489BUVT2M8LCU",
    "teamId": "017F65UHF0000000VV0AG80NVVSGSEQ6",
    "label": "U13",
@@ -226,22 +202,6 @@
    "competitionType": "Freundschaftsspiele"
   },
   {
-   "id": "031M6EC65C000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-09-13",
-   "time": "",
-   "home": "SPIELFREI",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "SPIELFREI",
-   "result": "",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "031OC3KQGO000000VS5489BUVT2M8LCU",
    "teamId": "016VG9A9M4000000VV0AG80NVSTF8QA3",
    "label": "U15",
@@ -304,38 +264,6 @@
    "result": "1:10",
    "competition": "U 13 (D-Jun.) BOL Mittelfranken",
    "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031M6EC64C000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-09-20",
-   "time": "12:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "(SG) SF Offenbau",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNKJO00000TVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "(SG) SF Offenbau",
-   "result": "1:2",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "0323SO4DDK000000VS5489BTVT7QHFUC",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-09-22",
-   "time": "18:30",
-   "home": "(SG) 1. FC Markt Berolzheim-Meinheim",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKM800000DVV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "(SG) 1. FC Markt Berolzheim-Meinheim",
-   "result": "2:0",
-   "competition": "U19 BFV-Pokal Kreis Neumarkt/Jura - Runde 2",
-   "competitionType": "Pokale"
   },
   {
    "id": "0323SIFHK0000000VS5489BUVSORQI22",
@@ -482,22 +410,6 @@
    "competitionType": "Meisterschaften"
   },
   {
-   "id": "031M6EC5L0000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-03",
-   "time": "15:00",
-   "home": "(SG) SC Ettenstatt",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKL0000017VV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "(SG) SC Ettenstatt",
-   "result": "1:0",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "0326GDCTNG000000VS5489BTVUCVBQ5B",
    "teamId": "017F65UHF0000000VV0AG80NVVSGSEQ6",
    "label": "U13",
@@ -594,22 +506,6 @@
    "competitionType": "Meisterschaften"
   },
   {
-   "id": "031M6EC5GC000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-11",
-   "time": "12:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "(SG) DJK Workerszell",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNKNG00000NVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "(SG) DJK Workerszell",
-   "result": "7:2",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "031LH9QJDG000000VS5489BTVSRD0UH9",
    "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
    "label": "U17",
@@ -623,22 +519,6 @@
    "opponent": "SVG Steinachgrund",
    "result": "4:2",
    "competition": "U 17 (B-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031M6EC5AK000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-16",
-   "time": "19:00",
-   "home": "(SG) TSV 1860 Weißenburg",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKNG00000EVV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "(SG) TSV 1860 Weißenburg",
-   "result": "2:0",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
    "competitionType": "Meisterschaften"
   },
   {
@@ -690,22 +570,6 @@
    "competitionType": "Meisterschaften"
   },
   {
-   "id": "031M6EC5PG000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-21",
-   "time": "18:30",
-   "home": "JFG Rothsee Süd",
-   "guest": "1. FC Beilngries",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNJLK00000LVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "1. FC Beilngries",
-   "result": "1:5",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "031LGSVTF4000000VS5489BTVSRD0UH9",
    "teamId": "017F65UHF0000000VV0AG80NVVSGSEQ6",
    "label": "U13",
@@ -738,22 +602,6 @@
    "competitionType": "Meisterschaften"
   },
   {
-   "id": "031M6EC58G000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-25",
-   "time": "12:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "JFG Jura-Schwarzachtal",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00V7CV4QQO000000VV0AG811VTEQ0GTM",
-   "isHome": true,
-   "opponent": "JFG Jura-Schwarzachtal",
-   "result": "2:0",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "031LH9QHHC000000VS5489BTVSRD0UH9",
    "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
    "label": "U17",
@@ -767,22 +615,6 @@
    "opponent": "SpVgg Mögeldorf",
    "result": "5:1",
    "competition": "U 17 (B-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031M6EC514000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-27",
-   "time": "18:30",
-   "home": "(SG) 1. FC Markt Berolzheim-Meinheim",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKM800000DVV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "(SG) 1. FC Markt Berolzheim-Meinheim",
-   "result": "8:1",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
    "competitionType": "Meisterschaften"
   },
   {
@@ -815,22 +647,6 @@
    "opponent": "TV 1848 Erlangen",
    "result": "0:0",
    "competition": "U 15 (C-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031M6EC5S4000000VS5489BTVSRD0UH9",
-   "teamId": "0182T5L5T8000000VV0AG80NVTL7UGGC",
-   "label": "U19",
-   "date": "2026-10-31",
-   "time": "15:30",
-   "home": "(SG) 1. FC Gunzenhausen",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKL000001FVV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "(SG) 1. FC Gunzenhausen",
-   "result": "2:0",
-   "competition": "U 19 (A-Jun.) KL Neumarkt/Jura Südwest",
    "competitionType": "Meisterschaften"
   },
   {
@@ -2390,14 +2206,6 @@
   "00ES8GNKJO00000SVV0AG08LVUPGND5I": "logos/00ES8GNKJO00000SVV0AG08LVUPGND5I.png",
   "00ES8GNJMS00001FVV0AG08LVUPGND5I": "logos/00ES8GNJMS00001FVV0AG08LVUPGND5I.png",
   "00ES8GNKL000001GVV0AG08LVUPGND5I": "logos/00ES8GNKL000001GVV0AG08LVUPGND5I.png",
-  "00ES8GNK4O000007VV0AG08LVUPGND5I": "logos/00ES8GNK4O000007VV0AG08LVUPGND5I.png",
-  "00ES8GNKJO00000TVV0AG08LVUPGND5I": "logos/00ES8GNKJO00000TVV0AG08LVUPGND5I.png",
-  "00ES8GNKM800000DVV0AG08LVUPGND5I": "logos/00ES8GNKM800000DVV0AG08LVUPGND5I.png",
-  "00ES8GNKL0000017VV0AG08LVUPGND5I": "logos/00ES8GNKL0000017VV0AG08LVUPGND5I.png",
-  "00ES8GNKNG00000NVV0AG08LVUPGND5I": "logos/00ES8GNKNG00000NVV0AG08LVUPGND5I.png",
-  "00ES8GNJLK00000LVV0AG08LVUPGND5I": "logos/00ES8GNJLK00000LVV0AG08LVUPGND5I.png",
-  "00V7CV4QQO000000VV0AG811VTEQ0GTM": "logos/00V7CV4QQO000000VV0AG811VTEQ0GTM.png",
-  "00ES8GNKL000001FVV0AG08LVUPGND5I": "logos/00ES8GNKL000001FVV0AG08LVUPGND5I.png",
   "00ES8GNHN400000TVV0AG08LVUPGND5I": "logos/00ES8GNHN400000TVV0AG08LVUPGND5I.png",
   "00ES8GNKM8000005VV0AG08LVUPGND5I": "logos/00ES8GNKM8000005VV0AG08LVUPGND5I.png",
   "00ES8GNKM8000016VV0AG08LVUPGND5I": "logos/00ES8GNKM8000016VV0AG08LVUPGND5I.png",
@@ -2410,6 +2218,7 @@
   "00ES8GNKR8000012VV0AG08LVUPGND5I": "logos/00ES8GNKR8000012VV0AG08LVUPGND5I.png",
   "00ES8GNKDG000019VV0AG08LVUPGND5I": "logos/00ES8GNKDG000019VV0AG08LVUPGND5I.png",
   "00ES8GNKR800001CVV0AG08LVUPGND5I": "logos/00ES8GNKR800001CVV0AG08LVUPGND5I.png",
+  "00ES8GNJLK00000LVV0AG08LVUPGND5I": "logos/00ES8GNJLK00000LVV0AG08LVUPGND5I.png",
   "030RE5HISC000000VS5489C2VTHLIB02": "logos/030RE5HISC000000VS5489C2VTHLIB02.png",
   "00ES8GNKM800000AVV0AG08LVUPGND5I": "logos/00ES8GNKM800000AVV0AG08LVUPGND5I.png",
   "00ES8GNKJO00000LVV0AG08LVUPGND5I": "logos/00ES8GNKJO00000LVV0AG08LVUPGND5I.png",
