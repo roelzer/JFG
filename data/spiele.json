@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:51:30.811Z",
+ "updated": "2026-12-20T17:16:32.401Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -35,7 +35,7 @@
    "id": "0325KAJI28000000VS5489BRVUOK2ECN",
    "name": "JFG Rothsee Süd",
    "typeName": "A-Junioren",
-   "competition": "A-Jun. 1. Rd. Gr. 5",
+   "competition": "A-Jun. 1. Rd. Gr. 4",
    "label": "U19",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -43,7 +43,7 @@
    "id": "02JR5RSHOC000000VS5489B1VVFL9LLH",
    "name": "JFG Rothsee Süd",
    "typeName": "B-Junioren",
-   "competition": "B-Jun. 1. Rd. Gr. 5",
+   "competition": "B-Jun. 1. Rd. Gr. 7",
    "label": "U17",
    "clubId": "016G94T91K000000VV0AG80NVUNAS2C2"
   },
@@ -1469,7 +1469,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "(SG) SV Mühlhausen",
-   "result": "",
+   "result": "0:0",
    "competition": "B-Jun. 1. Rd. Gr. 6",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1485,7 +1485,7 @@
    "guestClubId": "030RE5HISC000000VS5489C2VTHLIB02",
    "isHome": true,
    "opponent": "JFG Schloßberger Land",
-   "result": "",
+   "result": "3:1",
    "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1501,7 +1501,7 @@
    "guestClubId": "00ES8GNKIG000011VV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "TSV Berching",
-   "result": "",
+   "result": "8:0",
    "competition": "B-Jun. 1. Rd. Gr. 6",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1517,7 +1517,7 @@
    "guestClubId": "00ES8GNKJO00000KVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "(SG) TSV Mörsdorf",
-   "result": "",
+   "result": "2:0",
    "competition": "D1-Jun. 1. Rd. Gr 11",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1533,7 +1533,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "TSG 08 Roth",
-   "result": "",
+   "result": "2:1",
    "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1549,7 +1549,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "FB Reichertshofen",
-   "result": "",
+   "result": "0:8",
    "competition": "D1-Jun. 1. Rd. Gr 11",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1565,7 +1565,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "(SG) FC Plankstetten",
-   "result": "",
+   "result": "0:6",
    "competition": "B-Jun. 1. Rd. Gr. 6",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1581,7 +1581,7 @@
    "guestClubId": "00ES8GNKM800000AVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "SV Leerstetten",
-   "result": "",
+   "result": "2:1",
    "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1597,7 +1597,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "(SG) TSV Freystadt",
-   "result": "",
+   "result": "0:0",
    "competition": "D1-Jun. 1. Rd. Gr 11",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1613,7 +1613,7 @@
    "guestClubId": "00ES8GNKJO00000AVV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "(SG) TV 1879 Hilpoltstein",
-   "result": "",
+   "result": "3:2",
    "competition": "B-Jun. 1. Rd. Gr. 6",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1629,7 +1629,7 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "JFG Wendelsteiner Fußball",
-   "result": "",
+   "result": "1:0",
    "competition": "A-Jun. 1. Rd. Gr. 5",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1645,7 +1645,7 @@
    "guestClubId": "00ES8GNKL0000006VV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "(SG) DJK Weinsfeld",
-   "result": "",
+   "result": "8:1",
    "competition": "B-Jun. 1. Rd. Gr. 6",
    "competitionType": "Hallenturniere (Futsal)"
   },
@@ -1661,7 +1661,7 @@
    "guestClubId": "00ES8GNKJO000017VV0AG08LVUPGND5I",
    "isHome": true,
    "opponent": "(SG) DJK/SpVgg Rohr",
-   "result": "",
+   "result": "1:0",
    "competition": "D1-Jun. 1. Rd. Gr 11",
    "competitionType": "Hallenturniere (Futsal)"
   },
