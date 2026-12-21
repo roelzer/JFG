@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:16:32.401Z",
+ "updated": "2026-12-21T22:36:11.971Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -1170,54 +1170,6 @@
    "competitionType": "Meisterschaften"
   },
   {
-   "id": "031LH9QGN4000000VS5489BTVSRD0UH9",
-   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
-   "label": "U17",
-   "date": "2026-11-22",
-   "time": "10:45",
-   "home": "ASV Fürth",
-   "guest": "JFG Rothsee Süd",
-   "homeClubId": "00ES8GNKDG000019VV0AG08LVUPGND5I",
-   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "isHome": false,
-   "opponent": "ASV Fürth",
-   "result": "",
-   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031LH5A92C000000VS5489BTVSRD0UH9",
-   "teamId": "016VG9A9M4000000VV0AG80NVSTF8QA3",
-   "label": "U15",
-   "date": "2026-11-28",
-   "time": "13:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "ASV Neumarkt",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNKJO00000NVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "ASV Neumarkt",
-   "result": "",
-   "competition": "U 15 (C-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031LH9QGG8000000VS5489BTVSRD0UH9",
-   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
-   "label": "U17",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "FSV Erlangen-Bruck",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNKR800001CVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "FSV Erlangen-Bruck",
-   "result": "",
-   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
    "id": "032JR1TPU4000000VS5489BTVU989P58",
    "teamId": "02JR5RU0A0000000VS5489B1VVFL9LLH",
    "label": "U15",
@@ -1295,22 +1247,6 @@
    "opponent": "BSC Woffenbach",
    "result": "7:0",
    "competition": "U 15 (C-Jun.) BOL Mittelfranken",
-   "competitionType": "Meisterschaften"
-  },
-  {
-   "id": "031LH9QJ5G000000VS5489BTVSRD0UH9",
-   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
-   "label": "U17",
-   "date": "2026-12-05",
-   "time": "16:00",
-   "home": "JFG Rothsee Süd",
-   "guest": "Post SV Nürnberg",
-   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
-   "guestClubId": "00ES8GNKG000000JVV0AG08LVUPGND5I",
-   "isHome": true,
-   "opponent": "Post SV Nürnberg",
-   "result": "",
-   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
    "competitionType": "Meisterschaften"
   },
   {
@@ -1842,6 +1778,22 @@
    "competitionType": "Meisterschaften"
   },
   {
+   "id": "031LH9QGG8000000VS5489BTVSRD0UH9",
+   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
+   "label": "U17",
+   "date": "2027-03-17",
+   "time": "18:30",
+   "home": "JFG Rothsee Süd",
+   "guest": "FSV Erlangen-Bruck",
+   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "guestClubId": "00ES8GNKR800001CVV0AG08LVUPGND5I",
+   "isHome": true,
+   "opponent": "FSV Erlangen-Bruck",
+   "result": "",
+   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
+   "competitionType": "Meisterschaften"
+  },
+  {
    "id": "031LGSVVKS000000VS5489BTVSRD0UH9",
    "teamId": "017F65UHF0000000VV0AG80NVVSGSEQ6",
    "label": "U13",
@@ -1938,6 +1890,22 @@
    "competitionType": "Pokale"
   },
   {
+   "id": "031LH9QGN4000000VS5489BTVSRD0UH9",
+   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
+   "label": "U17",
+   "date": "2027-04-07",
+   "time": "18:30",
+   "home": "ASV Fürth",
+   "guest": "JFG Rothsee Süd",
+   "homeClubId": "00ES8GNKDG000019VV0AG08LVUPGND5I",
+   "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "isHome": false,
+   "opponent": "ASV Fürth",
+   "result": "",
+   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
+   "competitionType": "Meisterschaften"
+  },
+  {
    "id": "031LGSVVJG000000VS5489BTVSRD0UH9",
    "teamId": "017F65UHF0000000VV0AG80NVVSGSEQ6",
    "label": "U13",
@@ -1983,6 +1951,22 @@
    "opponent": "ASV Weisendorf",
    "result": "",
    "competition": "U 17 (B-Jun.) BOL Mittelfranken",
+   "competitionType": "Meisterschaften"
+  },
+  {
+   "id": "031LH5A92C000000VS5489BTVSRD0UH9",
+   "teamId": "016VG9A9M4000000VV0AG80NVSTF8QA3",
+   "label": "U15",
+   "date": "2027-04-14",
+   "time": "18:30",
+   "home": "JFG Rothsee Süd",
+   "guest": "ASV Neumarkt",
+   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "guestClubId": "00ES8GNKJO00000NVV0AG08LVUPGND5I",
+   "isHome": true,
+   "opponent": "ASV Neumarkt",
+   "result": "",
+   "competition": "U 15 (C-Jun.) BOL Mittelfranken",
    "competitionType": "Meisterschaften"
   },
   {
@@ -2093,6 +2077,22 @@
    "guestClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "isHome": false,
    "opponent": "SGV Nürnberg-Fürth 1883 2",
+   "result": "",
+   "competition": "U 17 (B-Jun.) BOL Mittelfranken",
+   "competitionType": "Meisterschaften"
+  },
+  {
+   "id": "031LH9QJ5G000000VS5489BTVSRD0UH9",
+   "teamId": "017F5H48CG000000VV0AG811VVU4E1VH",
+   "label": "U17",
+   "date": "2027-04-28",
+   "time": "18:30",
+   "home": "JFG Rothsee Süd",
+   "guest": "Post SV Nürnberg",
+   "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
+   "guestClubId": "00ES8GNKG000000JVV0AG08LVUPGND5I",
+   "isHome": true,
+   "opponent": "Post SV Nürnberg",
    "result": "",
    "competition": "U 17 (B-Jun.) BOL Mittelfranken",
    "competitionType": "Meisterschaften"
@@ -2408,8 +2408,8 @@
   "00ES8GNKG0000011VV0AG08LVUPGND5I": "logos/00ES8GNKG0000011VV0AG08LVUPGND5I.png",
   "00ES8GNKR800000FVV0AG08LVUPGND5I": "logos/00ES8GNKR800000FVV0AG08LVUPGND5I.png",
   "00ES8GNKR8000012VV0AG08LVUPGND5I": "logos/00ES8GNKR8000012VV0AG08LVUPGND5I.png",
-  "00ES8GNKDG000019VV0AG08LVUPGND5I": "logos/00ES8GNKDG000019VV0AG08LVUPGND5I.png",
   "00ES8GNKR800001CVV0AG08LVUPGND5I": "logos/00ES8GNKR800001CVV0AG08LVUPGND5I.png",
+  "00ES8GNKDG000019VV0AG08LVUPGND5I": "logos/00ES8GNKDG000019VV0AG08LVUPGND5I.png",
   "030RE5HISC000000VS5489C2VTHLIB02": "logos/030RE5HISC000000VS5489C2VTHLIB02.png",
   "00ES8GNKM800000AVV0AG08LVUPGND5I": "logos/00ES8GNKM800000AVV0AG08LVUPGND5I.png",
   "00ES8GNKJO00000LVV0AG08LVUPGND5I": "logos/00ES8GNKJO00000LVV0AG08LVUPGND5I.png",
