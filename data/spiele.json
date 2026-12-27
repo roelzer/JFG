@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:38:37.537Z",
+ "updated": "2026-12-27T19:42:09.249Z",
  "club": {
   "name": "JFG Rothsee Süd",
   "instagram": "@rothseekicker",
@@ -1624,11 +1624,11 @@
    "date": "2027-01-03",
    "time": "15:48",
    "home": "JFG Rothsee Süd (FB, DJ)",
-   "guest": "Team 8",
+   "guest": "DJK Ingolstadt U13 (2)",
    "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "guestClubId": "",
    "isHome": true,
-   "opponent": "Team 8",
+   "opponent": "DJK Ingolstadt U13 (2)",
    "result": "",
    "competition": "Gruppe B",
    "competitionType": "Hallenturniere (Futsal)"
@@ -1656,11 +1656,11 @@
    "date": "2027-01-04",
    "time": "15:06",
    "home": "JFG Rothsee Süd (FB, CJ)",
-   "guest": "Team 8",
+   "guest": "DJK Ingolstadt U15 (2)",
    "homeClubId": "016G94T91K000000VV0AG80NVUNAS2C2",
    "guestClubId": "",
    "isHome": true,
-   "opponent": "Team 8",
+   "opponent": "DJK Ingolstadt U15 (2)",
    "result": "",
    "competition": "Gruppe B",
    "competitionType": "Hallenturniere (Futsal)"
